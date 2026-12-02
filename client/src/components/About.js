@@ -152,16 +152,9 @@ const About = ({ githubData, loading }) => {
               <h3>More Tools & Platforms</h3>
               <div className="skills-icons-container">
                 <div className="skills-icons-wrapper">
-                  <div className="ai-tools-row">
-                    <span className="ai-tools-label text-gradient">AI-Assisted Development</span>
-                    <div className="ai-tools-chips">
-                      <span className="ai-chip"><span className="ai-chip-icon" aria-hidden="true">&gt;_</span>Claude Code</span>
-                      <span className="ai-chip"><span className="ai-chip-icon" aria-hidden="true">&gt;_</span>Codex</span>
-                    </div>
-                  </div>
                   <img
-                    src="https://skillicons.dev/icons?i=github,aws,linux,docker,vim,vscode&perline=6"
-                    alt="Development Tools: GitHub, AWS, Linux, Docker, Vim, VS Code"
+                    src="/images/tools-row-1.svg"
+                    alt="Development Tools: GitHub, AWS, Linux, Docker, Claude Code, VS Code"
                     className="skills-icons-row"
                   />
                   <img
@@ -170,8 +163,8 @@ const About = ({ githubData, loading }) => {
                     className="skills-icons-row"
                   />
                   <img
-                    src="https://skillicons.dev/icons?i=swift,java,arduino,unreal,discord,arch&perline=6"
-                    alt="Additional Skills: Swift, Java, Arduino, Unreal Engine, Discord, Arch Linux"
+                    src="/images/tools-row-3.svg"
+                    alt="Additional Skills: Swift, Java, Arduino, Unreal Engine, Codex, Arch Linux"
                     className="skills-icons-row"
                   />
                 </div>
